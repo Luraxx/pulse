@@ -2,6 +2,13 @@ import SwiftUI
 
 struct StrainDetailView: View {
     @Environment(AppModel.self) private var model
+    @State private var shareRequest: ShareRequest?
+
+    /// Teilen-Sheet: Tageskarte (workoutID nil) oder ein bestimmtes Workout.
+    private struct ShareRequest: Identifiable {
+        let workoutID: String?
+        var id: String { workoutID ?? "day" }
+    }
 
     var body: some View {
         ZStack {
@@ -24,6 +31,21 @@ struct StrainDetailView: View {
         }
         .navigationTitle(model.loc("Belastung", "Strain"))
         .navigationBarTitleDisplayMode(.inline)
+        .toolbar {
+            if model.strain(for: model.selectedDayKey) != nil {
+                ToolbarItem(placement: .topBarTrailing) {
+                    Button {
+                        shareRequest = ShareRequest(workoutID: nil)
+                    } label: {
+                        Image(systemName: "square.and.arrow.up")
+                    }
+                    .accessibilityLabel(model.loc("Als Bild teilen", "Share as image"))
+                }
+            }
+        }
+        .sheet(item: $shareRequest) { request in
+            ShareCardSheet(dayKey: model.selectedDayKey, workoutID: request.workoutID)
+        }
     }
 
     /// Belastungsziel des Tages aus der Recovery (Whoop-artiger Ziel-Strich).
@@ -182,6 +204,15 @@ struct StrainDetailView: View {
                                         .foregroundStyle(Theme.textSecondary)
                                 }
                             }
+                            Button {
+                                shareRequest = ShareRequest(workoutID: workout.id)
+                            } label: {
+                                Image(systemName: "square.and.arrow.up")
+                                    .font(.subheadline)
+                                    .foregroundStyle(Theme.textSecondary)
+                                    .frame(width: 32, height: 32)
+                            }
+                            .accessibilityLabel(model.loc("Workout als Bild teilen", "Share workout as image"))
                         }
                     }
                 }

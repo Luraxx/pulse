@@ -13,6 +13,11 @@ All notable changes to this project are documented here. The format is based on
   [`SIDELOADING.md`](SIDELOADING.md) ([#1](https://github.com/Luraxx/pulse/issues/1)).
 - The *Connect Google Health* screen shows the app's bundle ID, which the Google iOS
   client has to match.
+- **Share as image**: a workout or the day summary as a 1080×1920 story card or a
+  transparent sticker for your own photo, rendered on device and shared through the
+  system share sheet (Instagram, Messages, Save Image). Share buttons on Today, on the
+  strain page and on every workout
+  ([#5](https://github.com/Luraxx/pulse/issues/5)).
 
 ### Fixed
 

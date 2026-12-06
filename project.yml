@@ -44,6 +44,7 @@ targets:
         UISupportedInterfaceOrientations:
           - UIInterfaceOrientationPortrait
         ITSAppUsesNonExemptEncryption: false
+        NSPhotoLibraryAddUsageDescription: Pulse saves the image you chose to share to your photo library.
         UIBackgroundModes:
           - fetch
         BGTaskSchedulerPermittedIdentifiers:

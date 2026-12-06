@@ -42,6 +42,9 @@ against your own baseline. No server, no subscription, no tracking.
   activity, mapped against sex- and age-specific reference norms (calibrates over ~30
   days).
 - **Trends** — recovery vs. strain, sleep, HRV and resting HR over 7 / 30 / 90 days.
+- **Share as image** — a workout or the day as a 1080×1920 story card or a transparent
+  sticker, rendered on the phone and handed to the system share sheet (Instagram,
+  Messages, Save Image). Nothing leaves the app until you pick a target.
 
 All data stays **local on the iPhone** (JSON in Application Support). No account on
 any server, no analytics.

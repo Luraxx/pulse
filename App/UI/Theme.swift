@@ -135,6 +135,13 @@ enum Fmt {
         return dayTitleFormatter.string(from: date)
     }
 
+    /// Wie `dayTitle`, aber immer mit Datum statt „Heute“/„Gestern“: für
+    /// geteilte Bilder, die später angesehen werden.
+    static func dayLong(_ key: String) -> String {
+        guard let date = DayKey.date(from: key) else { return key }
+        return dayTitleFormatter.string(from: date)
+    }
+
     static func dayShort(_ key: String) -> String {
         guard let date = DayKey.date(from: key) else { return key }
         return dayShortFormatter.string(from: date)

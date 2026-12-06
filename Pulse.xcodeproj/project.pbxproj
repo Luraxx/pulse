@@ -40,6 +40,7 @@
 		D4B0AE05AB3F44713127E6BE /* DemoData.swift in Sources */ = {isa = PBXBuildFile; fileRef = D5F869CF6E95224BAE15673B /* DemoData.swift */; };
 		D5BECFFBF93D3F8D5F5AC10C /* AppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = DB9FC82DCD4912AC0B64BA6B /* AppModel.swift */; };
 		D8E7B10D0D41F1A632F600AE /* NotificationManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 82ED349698202E45F3883205 /* NotificationManager.swift */; };
+		DBD67CAB88FE8B6431C011D3 /* ShareCards.swift in Sources */ = {isa = PBXBuildFile; fileRef = 11FD54EC4AFD05DC6C1C604C /* ShareCards.swift */; };
 		DCD6475CDAA4486534D693E7 /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3198D4F823C6CD532863510E /* DashboardView.swift */; };
 		E587D02744EF7F3692CAC175 /* HealthMonitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = C15BE4A5649F7868205DF9A4 /* HealthMonitor.swift */; };
 		F1ABF7BAB79C5AD2D86B9B9E /* TrendsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1C1D271C269F20FB33EF4875 /* TrendsView.swift */; };
@@ -80,6 +81,7 @@
 		0CB2F0E6CE69786B6EEB85A9 /* SleepDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SleepDetailView.swift; sourceTree = "<group>"; };
 		0F84C18DF46A68242E67E143 /* ChartViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChartViews.swift; sourceTree = "<group>"; };
 		0FF575A8FD8E307B5E68E285 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		11FD54EC4AFD05DC6C1C604C /* ShareCards.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShareCards.swift; sourceTree = "<group>"; };
 		13FEF2D2118D74C3572DF349 /* Pulse.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Pulse.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		185C24FCADF7A363EDE6C243 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
 		1C17143D0869BB2132DE5A9C /* StrainEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StrainEngine.swift; sourceTree = "<group>"; };
@@ -237,6 +239,7 @@
 				30303E2382307A7D3041DF57 /* RecoveryDetailView.swift */,
 				C9C11BCA7D6467713DB530A3 /* RootView.swift */,
 				8E05EF3D7412CEB8BA8BE5C0 /* SettingsView.swift */,
+				11FD54EC4AFD05DC6C1C604C /* ShareCards.swift */,
 				0CB2F0E6CE69786B6EEB85A9 /* SleepDetailView.swift */,
 				461184189D2B77CBD1167571 /* StrainDetailView.swift */,
 				185C24FCADF7A363EDE6C243 /* Theme.swift */,
@@ -389,6 +392,7 @@
 				FD9920AE7B13545DD789281C /* RecoveryEngine.swift in Sources */,
 				BD97DCCA139ABD7624D298D9 /* RootView.swift in Sources */,
 				7A661333AFE517CFACF23E33 /* SettingsView.swift in Sources */,
+				DBD67CAB88FE8B6431C011D3 /* ShareCards.swift in Sources */,
 				8B51D72E85E4E170757ED6D0 /* SleepDetailView.swift in Sources */,
 				38A676CCED665F25CCC1EB79 /* SleepEngine.swift in Sources */,
 				3663F574FB938BB03103BFCB /* Stats.swift in Sources */,
