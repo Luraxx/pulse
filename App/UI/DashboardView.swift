@@ -3,6 +3,7 @@ import SwiftUI
 struct DashboardView: View {
     @Environment(AppModel.self) private var model
     @State private var showCustomize = false
+    @State private var showShare = false
 
     var body: some View {
         NavigationStack {
@@ -22,6 +23,16 @@ struct DashboardView: View {
                 if model.demoMode {
                     ToolbarItem(placement: .topBarLeading) {
                         PillBadge(text: "Demo", color: Theme.yellow)
+                    }
+                }
+                ToolbarItem(placement: .topBarTrailing) {
+                    if model.hasData {
+                        Button {
+                            showShare = true
+                        } label: {
+                            Image(systemName: "square.and.arrow.up")
+                        }
+                        .accessibilityLabel(model.loc("Als Bild teilen", "Share as image"))
                     }
                 }
                 ToolbarItem(placement: .topBarTrailing) {
@@ -48,6 +59,9 @@ struct DashboardView: View {
             }
             .sheet(isPresented: $showCustomize) {
                 DashboardCustomizeSheet()
+            }
+            .sheet(isPresented: $showShare) {
+                ShareCardSheet(dayKey: model.selectedDayKey)
             }
         }
     }
